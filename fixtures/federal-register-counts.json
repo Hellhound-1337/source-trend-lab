@@ -1,0 +1,101 @@
+[
+  {
+    "window": "jan-2024",
+    "series": "all",
+    "start": "2024-01-08",
+    "end": "2024-01-14",
+    "count": 499,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2024-01-08&conditions%5Bpublication_date%5D%5Blte%5D=2024-01-14&fields%5B%5D=type&per_page=1",
+    "raw_bytes": 407,
+    "raw_response_sha256": "266b3b65cfc99fe59ff080431ab135ce7a6ba3c15cf2f5068d4fc0f9992d94fd",
+    "captured_utc": "2026-12-08T18:56:58+00:00"
+  },
+  {
+    "window": "jan-2024",
+    "series": "rule",
+    "start": "2024-01-08",
+    "end": "2024-01-14",
+    "count": 65,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2024-01-08&conditions%5Bpublication_date%5D%5Blte%5D=2024-01-14&fields%5B%5D=type&per_page=1&conditions%5Btype%5D%5B%5D=RULE",
+    "raw_bytes": 452,
+    "raw_response_sha256": "8d96f79f91dad8beb669c586272904ed1991e87bf595002dcd7ac0c096c64e1c",
+    "captured_utc": "2026-12-08T18:57:00+00:00"
+  },
+  {
+    "window": "jan-2024",
+    "series": "proposed-rule",
+    "start": "2024-01-08",
+    "end": "2024-01-14",
+    "count": 27,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2024-01-08&conditions%5Bpublication_date%5D%5Blte%5D=2024-01-14&fields%5B%5D=type&per_page=1&conditions%5Btype%5D%5B%5D=PRORULE",
+    "raw_bytes": 473,
+    "raw_response_sha256": "ff3b14802c8769227f8e7b7df8c4ffb8df0fd0c76d4828eeab84c2f25823f066",
+    "captured_utc": "2026-12-08T18:57:02+00:00"
+  },
+  {
+    "window": "jan-2025",
+    "series": "all",
+    "start": "2025-01-06",
+    "end": "2025-01-12",
+    "count": 609,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-06&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-12&fields%5B%5D=type&per_page=1",
+    "raw_bytes": 409,
+    "raw_response_sha256": "53df04bdc1b3b6f49a46daa316072573070b52e2a1191fd5b40b707a94127416",
+    "captured_utc": "2026-12-08T18:57:04+00:00"
+  },
+  {
+    "window": "jan-2025",
+    "series": "rule",
+    "start": "2025-01-06",
+    "end": "2025-01-12",
+    "count": 62,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-06&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-12&fields%5B%5D=type&per_page=1&conditions%5Btype%5D%5B%5D=RULE",
+    "raw_bytes": 456,
+    "raw_response_sha256": "d0ded3de49341a0c67834822649db7ac3dcb9025a6565841aa247a6020e155ed",
+    "captured_utc": "2026-12-08T18:57:06+00:00"
+  },
+  {
+    "window": "jan-2025",
+    "series": "proposed-rule",
+    "start": "2025-01-06",
+    "end": "2025-01-12",
+    "count": 21,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-06&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-12&fields%5B%5D=type&per_page=1&conditions%5Btype%5D%5B%5D=PRORULE",
+    "raw_bytes": 473,
+    "raw_response_sha256": "bad413b85444c451ca72ad0a2ed1346061da7d3726c9d5ef0f0ba1e7e4e47c8e",
+    "captured_utc": "2026-12-08T18:57:15+00:00"
+  },
+  {
+    "window": "weekend-2025",
+    "series": "all",
+    "start": "2025-01-11",
+    "end": "2025-01-12",
+    "count": 0,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-11&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-12&fields%5B%5D=type&per_page=1",
+    "raw_bytes": 77,
+    "raw_response_sha256": "429c1e4f611914acc7fb8999ead21e0a9a3cbc1778277c428aea6f536b2f7f04",
+    "captured_utc": "2026-12-08T18:57:17+00:00"
+  },
+  {
+    "window": "early-2025",
+    "series": "all",
+    "start": "2025-01-06",
+    "end": "2025-01-08",
+    "count": 464,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-06&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-08&fields%5B%5D=type&per_page=1",
+    "raw_bytes": 407,
+    "raw_response_sha256": "23b2cf4b2cf6383954dc72acd98f0a9b9dd589d1358614ac1c86ff1497d39d6b",
+    "captured_utc": "2026-12-08T18:57:19+00:00"
+  },
+  {
+    "window": "late-2025",
+    "series": "all",
+    "start": "2025-01-09",
+    "end": "2025-01-12",
+    "count": 145,
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-09&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-12&fields%5B%5D=type&per_page=1",
+    "raw_bytes": 409,
+    "raw_response_sha256": "3d68359100558bd7e33df25c15c410b0378c0f4ca6f3a3a86c3e47caa02524d8",
+    "captured_utc": "2026-12-08T18:57:21+00:00"
+  }
+]

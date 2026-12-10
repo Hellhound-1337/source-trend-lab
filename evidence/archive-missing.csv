@@ -1,0 +1,4 @@
+source,role,window,start,end,series,indexed_documents,denominator_all_types,share,state,manifest_sha256
+FederalRegister.gov informational index,selected,weekend-2025,2025-01-11,2025-01-12,rule,,0,,unobserved,50296376608c47c172654e756caaffb90fe65650a0aeb27a9fa0755a9b4a1d35
+FederalRegister.gov informational index,current,jan-2025,2025-01-06,2025-01-12,rule,62,609,10.1806,measured,50296376608c47c172654e756caaffb90fe65650a0aeb27a9fa0755a9b4a1d35
+FederalRegister.gov informational index,prior,jan-2024,2024-01-08,2024-01-14,rule,65,499,13.0261,measured,50296376608c47c172654e756caaffb90fe65650a0aeb27a9fa0755a9b4a1d35

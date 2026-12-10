@@ -1,0 +1,89 @@
+{
+  "scope": "Indexed publication metadata only; not attention, popularity, sentiment or policy effects.",
+  "source": "FederalRegister.gov informational index",
+  "source_rights": "Aggregate factual count subset; no document text, names, IDs or images distributed.",
+  "manifest_sha256": "50296376608c47c172654e756caaffb90fe65650a0aeb27a9fa0755a9b4a1d35",
+  "selected": {
+    "window": "jan-2025",
+    "start": "2025-01-06",
+    "end": "2025-01-12",
+    "series": "rule",
+    "indexed_documents": 62,
+    "denominator_all_types": 609,
+    "share": 10.1806,
+    "share_fraction": "62/609",
+    "state": "measured",
+    "provenance": {
+      "window": "jan-2025",
+      "series": "rule",
+      "start": "2025-01-06",
+      "end": "2025-01-12",
+      "count": 62,
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-06&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-12&fields%5B%5D=type&per_page=1&conditions%5Btype%5D%5B%5D=RULE",
+      "raw_bytes": 456,
+      "raw_response_sha256": "d0ded3de49341a0c67834822649db7ac3dcb9025a6565841aa247a6020e155ed",
+      "captured_utc": "2026-12-08T18:57:06+00:00"
+    }
+  },
+  "matched_calendar_comparison": {
+    "same_month": true,
+    "weekday_aligned": true,
+    "note": "Two seven-day January windows 52 weeks apart; one match is not a seasonal model.",
+    "current": {
+      "window": "jan-2025",
+      "start": "2025-01-06",
+      "end": "2025-01-12",
+      "series": "rule",
+      "indexed_documents": 62,
+      "denominator_all_types": 609,
+      "share": 10.1806,
+      "share_fraction": "62/609",
+      "state": "measured",
+      "provenance": {
+        "window": "jan-2025",
+        "series": "rule",
+        "start": "2025-01-06",
+        "end": "2025-01-12",
+        "count": 62,
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-06&conditions%5Bpublication_date%5D%5Blte%5D=2025-01-12&fields%5B%5D=type&per_page=1&conditions%5Btype%5D%5B%5D=RULE",
+        "raw_bytes": 456,
+        "raw_response_sha256": "d0ded3de49341a0c67834822649db7ac3dcb9025a6565841aa247a6020e155ed",
+        "captured_utc": "2026-12-08T18:57:06+00:00"
+      }
+    },
+    "prior": {
+      "window": "jan-2024",
+      "start": "2024-01-08",
+      "end": "2024-01-14",
+      "series": "rule",
+      "indexed_documents": 65,
+      "denominator_all_types": 499,
+      "share": 13.0261,
+      "share_fraction": "65/499",
+      "state": "measured",
+      "provenance": {
+        "window": "jan-2024",
+        "series": "rule",
+        "start": "2024-01-08",
+        "end": "2024-01-14",
+        "count": 65,
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2024-01-08&conditions%5Bpublication_date%5D%5Blte%5D=2024-01-14&fields%5B%5D=type&per_page=1&conditions%5Btype%5D%5B%5D=RULE",
+        "raw_bytes": 452,
+        "raw_response_sha256": "8d96f79f91dad8beb669c586272904ed1991e87bf595002dcd7ac0c096c64e1c",
+        "captured_utc": "2026-12-08T18:57:00+00:00"
+      }
+    },
+    "absolute_change_documents": -3,
+    "percentage_point_change": -2.8455
+  },
+  "verification": {
+    "independent_nonoverlapping_partition_total": 609,
+    "observed_whole_window": 609
+  },
+  "legend": {
+    "measured": "captured count",
+    "sparse": "captured positive count below 20; descriptive only",
+    "measured_zero": "request returned zero indexed records for this scope",
+    "unobserved": "no query captured for this cell; unknown, not zero"
+  }
+}
