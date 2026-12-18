@@ -10,9 +10,7 @@ Separate topic discovery from evidence of growth. Replay a three-source fictiona
 
 **Reproduce.** With Python 3.12 and a browser, run `python3.12 -B trend_workbench.py --port 0` from the private repository root. Open the printed loopback address at `/seasonal`, load the bundled fictional sample, compare both columns and export the report. The source-backed archive is a separate bounded comparison; no credentials or package install are needed for the fictional replay. Stop with Ctrl+C. For provenance, see the repository's `DATA_SOURCES.md` and [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1/).
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d180981c684cfc1b3cba8ae80)
 
