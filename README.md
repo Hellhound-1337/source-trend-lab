@@ -1,4 +1,4 @@
-# Source Trend Tracker
+# Source Trend Lab
 
 Finding a topic is easy. Showing that it is growing is harder. Replay a fictional three-source season and inspect which alerts survive when coverage is comparable—and which are withheld when it is not.
 
@@ -12,7 +12,7 @@ Finding a topic is easy. Showing that it is growing is harder. Replay a fictiona
 
 ## Case study
 
-[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
+[Portfolio case index](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
